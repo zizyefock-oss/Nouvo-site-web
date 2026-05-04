@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>html.com | Modern Design</title>
+  <style>
+    /* 1. Reset ak Background anime */
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(-45deg, #0f172a, #1e293b, #064e3b, #020617);
+      background-size: 400% 400%;
+      animation: gradient 15s ease infinite;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      overflow: hidden;
+    }
+
+    @keyframes gradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* 2. Style pou Tit la */
+    .container {
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 5rem;
+      color: #fff;
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      margin: 0;
+      cursor: pointer;
+      transition: 0.5s;
+      text-shadow: 0 0 10px rgba(34, 197, 94, 0.5);
+    }
+
+    /* 3. Efè Glow lè w pase sourit la (Hover) */
+    h1:hover {
+      color: #22c55e;
+      text-shadow: 0 0 20px #22c55e, 0 0 50px #22c55e;
+      transform: scale(1.1);
+    }
+
+    /* 4. Ti liy animasyon anba tit la */
+    .line {
+      width: 0;
+      height: 4px;
+      background: #22c55e;
+      margin: 10px auto;
+      transition: 0.5s;
+      border-radius: 10px;
+    }
+
+    h1:hover + .line {
+      width: 100%;
+    }
+
+    /* Ti mesaj anba */
+    p {
+      color: #94a3b8;
+      margin-top: 20px;
+      font-size: 14px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1 onclick="greet()">html.com</h1>
+    <div class="line"></div>
+    <p>Klike sou tit la pou yon sipriz</p>
+  </div>
+
+  <script>
+    // Yon ti fonksyon pou rann li entèaktif
+    function greet() {
+      alert("Byenveni sou html.com! Kòd ou a ap vin pi bèl chak jou. 🔥");
+    }
+    
+    console.log("Paj la optimize ak siksè!");
+  </script>
+
+</body>
+</html>
+
